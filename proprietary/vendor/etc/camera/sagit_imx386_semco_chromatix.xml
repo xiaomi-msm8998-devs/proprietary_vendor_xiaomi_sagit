@@ -107,15 +107,15 @@ special_mode_mask values:
       <A3Video>sagit_imx386_semco_zsl_video</A3Video>
     </ChromatixName>
     <ChromatixName sensor_resolution_index="1" special_mode_mask="0">
-      <ISPPreview>sagit_imx386_semco_snapshot</ISPPreview>
-      <ISPSnapshot>sagit_imx386_semco_snapshot</ISPSnapshot>
-      <ISPVideo>sagit_imx386_semco_snapshot</ISPVideo>
-      <CPPPreview>sagit_imx386_semco_cpp_preview</CPPPreview>
-      <CPPSnapshot>sagit_imx386_semco_cpp_snapshot</CPPSnapshot>
-      <CPPVideo>sagit_imx386_semco_cpp_video</CPPVideo>
-      <CPPLiveshot>sagit_imx386_semco_cpp_liveshot</CPPLiveshot>
-      <A3Preview>sagit_imx386_semco_default_preview</A3Preview>
-      <A3Video>sagit_imx386_semco_default_video</A3Video>
+      <ISPPreview>sagit_imx386_semco_hfr_60</ISPPreview>
+      <ISPSnapshot>sagit_imx386_semco_hfr_60</ISPSnapshot>
+      <ISPVideo>sagit_imx386_semco_hfr_60</ISPVideo>
+      <CPPPreview>sagit_imx386_semco_cpp_hfr_60</CPPPreview>
+      <CPPSnapshot>sagit_imx386_semco_cpp_hfr_60</CPPSnapshot>
+      <CPPVideo>sagit_imx386_semco_cpp_hfr_60</CPPVideo>
+      <CPPLiveshot>sagit_imx386_semco_cpp_hfr_60</CPPLiveshot>
+      <A3Preview>sagit_imx386_semco_hfr_60_3a</A3Preview>
+      <A3Video>sagit_imx386_semco_hfr_60_3a</A3Video>
     </ChromatixName>
     <ChromatixName sensor_resolution_index="2" special_mode_mask="0">
       <ISPPreview>sagit_imx386_semco_snapshot_hdr</ISPPreview>
@@ -163,6 +163,28 @@ special_mode_mask values:
       <CPPLiveshot>sagit_imx386_semco_cpp_hfr_120</CPPLiveshot>
       <A3Preview>sagit_imx386_semco_hfr_120_3a</A3Preview>
       <A3Video>sagit_imx386_semco_hfr_120_3a</A3Video>
+    </ChromatixName>
+    <ChromatixName sensor_resolution_index="5" special_mode_mask="0">
+      <ISPPreview>sagit_imx386_semco_snapshot</ISPPreview>
+      <ISPSnapshot>sagit_imx386_semco_snapshot</ISPSnapshot>
+      <ISPVideo>sagit_imx386_semco_snapshot</ISPVideo>
+      <CPPPreview>sagit_imx386_semco_cpp_preview</CPPPreview>
+      <CPPSnapshot>sagit_imx386_semco_cpp_snapshot</CPPSnapshot>
+      <CPPVideo>sagit_imx386_semco_cpp_video</CPPVideo>
+      <CPPLiveshot>sagit_imx386_semco_cpp_liveshot</CPPLiveshot>
+      <A3Preview>sagit_imx386_semco_default_preview</A3Preview>
+      <A3Video>sagit_imx386_semco_default_video</A3Video>
+    </ChromatixName>
+    <ChromatixName sensor_resolution_index="6" special_mode_mask="0">
+      <ISPPreview>sagit_imx386_semco_snapshot</ISPPreview>
+      <ISPSnapshot>sagit_imx386_semco_snapshot</ISPSnapshot>
+      <ISPVideo>sagit_imx386_semco_snapshot</ISPVideo>
+      <CPPPreview>sagit_imx386_semco_cpp_hfr_60</CPPPreview>
+      <CPPSnapshot>sagit_imx386_semco_cpp_hfr_60</CPPSnapshot>
+      <CPPVideo>sagit_imx386_semco_cpp_hfr_60</CPPVideo>
+      <CPPLiveshot>sagit_imx386_semco_cpp_hfr_60</CPPLiveshot>
+      <A3Preview>sagit_imx386_semco_hfr_90_3a</A3Preview>
+      <A3Video>sagit_imx386_semco_hfr_90_3a</A3Video>
     </ChromatixName>
   </ResolutionChromatixInfo>
 </ChromatixConfigurationRoot>

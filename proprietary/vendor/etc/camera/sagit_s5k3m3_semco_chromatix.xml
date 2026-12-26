@@ -102,15 +102,15 @@ special_mode_mask values:
       <A3Video>s5k3m3_semco_zsl_video_ad5816g</A3Video>
     </ChromatixName>
     <ChromatixName sensor_resolution_index="1">
-      <ISPPreview>s5k3m3_semco_video_4k</ISPPreview>
-      <ISPSnapshot>s5k3m3_semco_video_4k</ISPSnapshot>
-      <ISPVideo>s5k3m3_semco_video_4k</ISPVideo>
-      <CPPPreview>s5k3m3_semco_cpp_preview</CPPPreview>
-      <CPPSnapshot>s5k3m3_semco_cpp_snapshot</CPPSnapshot>
-      <CPPVideo>s5k3m3_semco_cpp_video_4k</CPPVideo>
-      <CPPLiveshot>s5k3m3_semco_cpp_liveshot</CPPLiveshot>
-      <A3Preview>s5k3m3_semco_4k_preview_ad5816g</A3Preview>
-      <A3Video>s5k3m3_semco_4k_video_ad5816g</A3Video>
+      <ISPPreview>s5k3m3_semco_hfr_90</ISPPreview>
+      <ISPSnapshot>s5k3m3_semco_hfr_90</ISPSnapshot>
+      <ISPVideo>s5k3m3_semco_hfr_90</ISPVideo>
+      <CPPPreview>s5k3m3_semco_cpp_hfr_90</CPPPreview>
+      <CPPSnapshot>s5k3m3_semco_cpp_hfr_90</CPPSnapshot>
+      <CPPVideo>s5k3m3_semco_cpp_hfr_90</CPPVideo>
+      <CPPLiveshot>s5k3m3_semco_cpp_hfr_90</CPPLiveshot>
+      <A3Preview>s5k3m3_semco_hfr_90_ad5816g</A3Preview>
+      <A3Video>s5k3m3_semco_hfr_90_ad5816g</A3Video>
     </ChromatixName>
     <ChromatixName sensor_resolution_index="2">
       <ISPPreview>s5k3m3_semco_preview</ISPPreview>
@@ -146,26 +146,26 @@ special_mode_mask values:
       <A3Video>s5k3m3_semco_hfr_60_ad5816g</A3Video>
     </ChromatixName>
     <ChromatixName sensor_resolution_index="5">
-      <ISPPreview>s5k3m3_semco_hfr_90</ISPPreview>
-      <ISPSnapshot>s5k3m3_semco_hfr_90</ISPSnapshot>
-      <ISPVideo>s5k3m3_semco_hfr_90</ISPVideo>
+      <ISPPreview>s5k3m3_semco_video_4k</ISPPreview>
+      <ISPSnapshot>s5k3m3_semco_video_4k</ISPSnapshot>
+      <ISPVideo>s5k3m3_semco_video_4k</ISPVideo>
+      <CPPPreview>s5k3m3_semco_cpp_preview</CPPPreview>
+      <CPPSnapshot>s5k3m3_semco_cpp_snapshot</CPPSnapshot>
+      <CPPVideo>s5k3m3_semco_cpp_video_4k</CPPVideo>
+      <CPPLiveshot>s5k3m3_semco_cpp_liveshot</CPPLiveshot>
+      <A3Preview>s5k3m3_semco_4k_preview_ad5816g</A3Preview>
+      <A3Video>s5k3m3_semco_4k_video_ad5816g</A3Video>
+    </ChromatixName>
+    <ChromatixName sensor_resolution_index="6">
+      <ISPPreview>s5k3m3_semco_video_4k</ISPPreview>
+      <ISPSnapshot>s5k3m3_semco_video_4k</ISPSnapshot>
+      <ISPVideo>s5k3m3_semco_video_4k</ISPVideo>
       <CPPPreview>s5k3m3_semco_cpp_hfr_90</CPPPreview>
       <CPPSnapshot>s5k3m3_semco_cpp_hfr_90</CPPSnapshot>
       <CPPVideo>s5k3m3_semco_cpp_hfr_90</CPPVideo>
       <CPPLiveshot>s5k3m3_semco_cpp_hfr_90</CPPLiveshot>
       <A3Preview>s5k3m3_semco_hfr_90_ad5816g</A3Preview>
       <A3Video>s5k3m3_semco_hfr_90_ad5816g</A3Video>
-    </ChromatixName>
-    <ChromatixName sensor_resolution_index="6">
-      <ISPPreview>s5k3m3_semco_hfr_120</ISPPreview>
-      <ISPSnapshot>s5k3m3_semco_hfr_120</ISPSnapshot>
-      <ISPVideo>s5k3m3_semco_hfr_120</ISPVideo>
-      <CPPPreview>s5k3m3_semco_cpp_hfr_120</CPPPreview>
-      <CPPSnapshot>s5k3m3_semco_cpp_hfr_120</CPPSnapshot>
-      <CPPVideo>s5k3m3_semco_cpp_hfr_120</CPPVideo>
-      <CPPLiveshot>s5k3m3_semco_cpp_hfr_120</CPPLiveshot>
-      <A3Preview>s5k3m3_semco_hfr_120_ad5816g</A3Preview>
-      <A3Video>s5k3m3_semco_hfr_120_ad5816g</A3Video>
     </ChromatixName>
   </ResolutionChromatixInfo>
 </ChromatixConfigurationRoot>
